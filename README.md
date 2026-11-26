@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=1500&color=FFFFFF&background=0B0F2A&center=true&vCenter=true&width=800&height=80&lines=MUHAMMAD+SAQIB" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=3000&pause=1200&color=7DF9FF&background=0B0F2A&center=true&vCenter=true&width=800&height=50&lines=NOC+ENGINEER+%2F%2F+MLOPS+BUILDER;%3E+24%2F7+SYSTEMS+ONLINE;%3E+LOADING+MLOPS+SKILLS...;%3E+MISSION%3A+MASTERS+IN+SOUTH+KOREA" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=3000&pause=1200&color=7DF9FF&background=0B0F2A&center=true&vCenter=true&width=800&height=50&lines=NOC+ENGINEER+%2F%2F+MLOPS+BUILDER;%3E+24%2F7+SYSTEMS+ONLINE;%3E+LOADING+MLOPS+SKILLS...;%3E+BUILDING+RELIABLE+AI+SYSTEMS" />
 
 <img src="https://komarev.com/ghpvc/?username=Xaqib-2001&label=PLAYER+VIEWS&color=5b2a86&style=for-the-badge" />
 
@@ -17,7 +17,7 @@
 - > whoami: Muhammad Saqib, NOC Engineer, Islamabad
 - > uptime: monitoring live IT infrastructure 24/7 since Nov 2024
 - > current_mission: master MLOps, from model to container to cluster to monitored service
-- > next_destination: funded M.S. in Cloud and AI Systems, South Korea
+- > next_destination: research in cloud computing and AI infrastructure
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b2a86,100:0b0f2a&height=60&section=header" width="100%" />
 
@@ -28,7 +28,7 @@
 - BASE: Islamabad, Pakistan
 - ORIGIN: BSCS, CECOS University
 - STATUS: Leveling up in MLOps, DevOps and Cloud
-- MISSION: Funded M.S. in Cloud and AI Systems, South Korea
+- FOCUS: Building reliable, automated cloud and AI infrastructure
 
 By day I guard live IT infrastructure, hunting alarms and fixing incidents. By night I am building the skills to ship machine learning models into automated, monitored production systems.
 

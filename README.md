@@ -87,8 +87,6 @@ By day I guard live IT infrastructure, hunting alarms and fixing incidents. By n
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b2a86,100:0b0f2a&height=60&section=header" width="100%" />
 
-## [ REPO GALAXY ]
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Xaqib-2001&show_icons=true&theme=midnight-purple&bg_color=0b0f2a&hide_border=true" />
@@ -106,7 +104,11 @@ By day I guard live IT infrastructure, hunting alarms and fixing incidents. By n
 
 <div align="center">
 
-<a href="mailto:saqib.2001.000@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0b0f2a?style=for-the-badge&logo=gmail&logoColor=7df9ff" /></a>
+<a href="mailto:saqib.2001.000@gmail.com"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2500&pause=1500&color=7DF9FF&background=0B0F2A&center=true&vCenter=true&width=620&height=50&lines=%5B%40%5D+SAQIB.2001.000%40GMAIL.COM;%3E+SEND+MESSAGE..." /></a>
+
+<a href="mailto:saqib.2001.000@gmail.com"><img src="https://img.shields.io/badge/%5B%40%5D_SEND_MAIL-FF2A6D?style=for-the-badge&labelColor=5B2A86&color=0B0F2A" /></a>
+
+saqib.2001.000@gmail.com
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0b0f2a&height=30&section=footer" width="100%" />
 

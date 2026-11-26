@@ -10,7 +10,16 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,100:5b2a86&height=60&section=header" width="100%" />
+
+## [ BOOT SEQUENCE ]
+
+- > whoami: Muhammad Saqib, NOC Engineer, Islamabad
+- > uptime: monitoring live IT infrastructure 24/7 since Nov 2024
+- > current_mission: master MLOps, from model to container to cluster to monitored service
+- > next_destination: funded M.S. in Cloud and AI Systems, South Korea
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b2a86,100:0b0f2a&height=60&section=header" width="100%" />
 
 ## [ PLAYER PROFILE ]
 
@@ -23,7 +32,7 @@
 
 By day I guard live IT infrastructure, hunting alarms and fixing incidents. By night I am building the skills to ship machine learning models into automated, monitored production systems.
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,100:5b2a86&height=60&section=header" width="100%" />
 
 ## [ ACTIVE SKILLS ]
 
@@ -49,7 +58,21 @@ By day I guard live IT infrastructure, hunting alarms and fixing incidents. By n
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b2a86,100:0b0f2a&height=60&section=header" width="100%" />
+
+## [ SKILL LEVELS ]
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LINUX-ADVANCED-7df9ff?style=flat-square&labelColor=0b0f2a" />
+<img src="https://img.shields.io/badge/MONITORING-ADVANCED-7df9ff?style=flat-square&labelColor=0b0f2a" />
+<img src="https://img.shields.io/badge/BASH_AND_ANSIBLE-INTERMEDIATE-c77dff?style=flat-square&labelColor=0b0f2a" />
+<img src="https://img.shields.io/badge/PYTHON-BEGINNER-ff2a6d?style=flat-square&labelColor=0b0f2a" />
+<img src="https://img.shields.io/badge/DOCKER_AND_K8S-BEGINNER-ff2a6d?style=flat-square&labelColor=0b0f2a" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,100:5b2a86&height=60&section=header" width="100%" />
 
 ## [ QUEST LOG ]
 
@@ -62,7 +85,7 @@ By day I guard live IT infrastructure, hunting alarms and fixing incidents. By n
 - [ ] Monitoring with Prometheus and Grafana
 - [ ] FINAL BOSS: an end-to-end MLOps pipeline
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b2a86,100:0b0f2a&height=60&section=header" width="100%" />
 
 ## [ REPO GALAXY ]
 
@@ -75,11 +98,9 @@ By day I guard live IT infrastructure, hunting alarms and fixing incidents. By n
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Xaqib-2001&bg_color=0b0f2a&color=7df9ff&line=c77dff&point=ffffff&area=true&area_color=5b2a86&hide_border=true" />
 
-<a href="https://github.com/Xaqib-2001"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Xaqib-2001&repo=Xaqib-2001&theme=midnight-purple&bg_color=0b0f2a&hide_border=true" /></a>
-
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,100:5b2a86&height=60&section=header" width="100%" />
 
 ## [ CONTACT TERMINAL ]
 
